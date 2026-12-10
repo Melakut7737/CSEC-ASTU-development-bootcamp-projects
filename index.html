@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+</head>
+<body>
+    <header>
+        <h1>HTML portifolio in CSEC Bootcamp <img src="imaged.png" width="20px" height="20px"></h1>
+   </di>
+        
+        <nav>
+            <ul>
+                <li><a href="#about">Home</a></li>
+                <li><a href="#skills">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Student Information</h2>
+            <img 
+                src="imaged.png" 
+                alt="Portrait photo" 
+                width="180" 
+                height="180"
+            >
+            <p><strong>Full Name:</strong> MELAKU</p>
+            <p><strong>Student ID:</strong> ugr//00000/18</p>
+            <p><strong>Department:</strong> Software Engineering</p>
+            <p><strong>Year of Study:</strong> 2nd Year</p>
+        </section>
+        <hr>
+        <section id="skills">
+            <h2 >Skills</h2>
+            <ul>
+                <li>HTML &amp; python</li>
+                <li>CSS &amp; Responsive Design</li>
+                <li>JavaScript</li>
+                <li>Python Programming</li>
+                <li>Git &amp; GitHub Version Control</li>
+            </ul>
+        </section>
+
+    
+        <section>
+            <table border="4" cellpadding="10" cellspacing="0">
+                <thead>
+                    <th colspan="4" > <strong>PROJECTS I ACHIEVED BEFORE</strong></th>
+                    <tr>
+                        <th >Project Name</th>
+                        <th>Description</th>
+                        <th>Technologies Used</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Campus Library Finder</td>
+                        <td>A web directory that helps students locate textbooks and study rooms.</td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>Student Grade Calculator</td>
+                        <td>A command-line tool that calculates semester GPA from course weights.</td>
+                        <td>Python</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>Personal Portfolio</td>
+                        <td>A static profile webpage showcasing coursework and contact details.</td>
+                        <td>HTML5</td>
+                        <td>2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+            <h2 id="contact">Contact Me</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="full-name">Your Name:</label><br>
+                    <input type="text" id="full-name" name="full_name" placeholder="Enter your name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email-address">Your Email:</label><br>
+                    <input type="email" id="email-address" name="email_address" placeholder="you@example.com" required>
+                </div>
+                <br>
+                <div>
+                    <label for="subject">Subject:</label><br>
+                    <select id="subject" name="subject">
+                        <option value="project">Project Collaboration</option>
+                        <option value="study">Study Group</option>
+                        <option value="other">General Inquiry</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here..." required></textarea>
+                </div>
+                <br>
+                <button type="submit">Send Message</button>
+            </form>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Dawit Kebede. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
