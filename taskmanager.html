@@ -28,8 +28,11 @@
         <p>Start small add just one thing you want to knock out today and take it step by step.</p>
     </section> <hr>
     <!-- Dashboard Section -->
+
 <section id="dashboard">
     <h2>Dashboard</h2>
+    <fieldset>
+    <legend>Dashboard</legend>
     <p>Welcome to your TaskFlow dashboard!</p>
 
     <article>
@@ -51,12 +54,12 @@
         <h3>Overdue Tasks</h3>
         <p>3</p>
     </article>
-
+</fieldset>
 </section>
 
 
-<section id="create-task">
-    <h2>Create a New Task</h2>
+<fieldset id="create-task">
+    <legend>Create a New Task</legend>
     <p>Fill in the information below to create a new task.</p>
 
     <form action="#" method="post">
@@ -98,7 +101,7 @@
         <!-- Priority -->
         <div>
             <label for="priority">Priority:</label><br>
-            <select id="priority" name="priority">
+            <select id="priority" name="priority" required>
                 <option value="">Select priority</option>
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
@@ -144,14 +147,14 @@
         <button type="submit">Create Task</button>
 
     </form>
-</section>
+</fieldset>
 
 
 <section id="my-tasks">
     <h2>My Tasks</h2>
-    <p>Here are your existing tasks.</p>
+    <h3>Here are your existing tasks.</h3>
 
-    <table border="5"cellpadding="5" cellspacing="0">
+    <table border="3"cellpadding="5" cellspacing="0">
         <thead>
             <tr >
                 <th colspan="8">Existing Tasks</th>
@@ -214,7 +217,7 @@
                 <td>Health</td>
                 <td>Completed</td>
                 <td>
-                    <input type="checkbox" id="task3-completed" name="task3-completed" checked>
+                    <input type="checkbox" id="task3-completed" name="task3-completed">
                     <label for="task3-completed">Completed</label>
                 </td>
                 <td>
@@ -356,7 +359,6 @@
 
     </form>
 </section>
-
 
 <footer id="about">
     <section>
