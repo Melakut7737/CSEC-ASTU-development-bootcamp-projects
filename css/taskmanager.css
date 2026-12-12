@@ -7,6 +7,7 @@
     --heading-size:2rem;
     --paragraph-size:1rem;
     --hover-color: #4f46e5;
+    --border-radius:8px;
 
 }
 
@@ -284,5 +285,124 @@ scroll-margin-top: 90px;
     .profile{
         margin-left: auto;
         margin-right: 5px;
+    }
+}
+
+/* ===== Create task form ===== */
+#create-task {
+    width: 98%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px 24px 28px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow:var(--box-shadow);
+    box-sizing: border-box;
+}
+#create-task h2 {
+    padding: 0 8px;
+    font-size: var(--heading-size);
+    font-weight: bold;
+    color: var(--primary-color);
+    text-align: center;
+}
+#create-task > p {
+    text-align: center;
+    color: #6b7280;
+    margin: 0 0 20px;
+}
+#create-task form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px 20px;
+}
+/* Each field group: label above, control below, same width */
+#create-task form > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+#create-task label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #374151;
+}
+#create-task br {
+    display: none;
+}
+#create-task input:not([type="checkbox"]),
+#create-task textarea,
+#create-task select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 16px;
+    color: #111827;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius:var(--border-radius);
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+#create-task textarea {
+    min-height: 60px;
+    resize: vertical;
+}
+#create-task input:not([type="checkbox"]):focus,
+#create-task textarea:focus,
+#create-task select:focus {
+    outline: none;
+    border-color: var(--hover-color);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25);
+}
+/* Reminder checkbox row */
+#create-task form > div:has(input[type="checkbox"]) {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+#create-task input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--hover-color);
+    cursor: pointer;
+}
+#create-task form > div:has(input[type="checkbox"]) label {
+    font-weight: normal;
+    cursor: pointer;
+}
+/* Submit button */
+#create-task button[type="submit"] {
+    justify-self: stretch;
+    min-height: 46px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+#create-task button[type="submit"]:hover {
+    background-color: var(--hover-color);
+}
+#create-task button[type="submit"]:active {
+    transform: scale(0.98);
+}
+#create-task button[type="submit"]:focus-visible {
+    outline: 3px solid rgba(79, 70, 229, 0.4);
+    outline-offset: 2px;
+}
+
+/* Wider screens: related fields side by side */
+@media (min-width: 640px) {
+    #create-task form {
+        grid-template-columns: 1fr 1fr;
     }
 }
