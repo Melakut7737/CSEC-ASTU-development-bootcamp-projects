@@ -4,11 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>task manager app</title>
+    <link rel="stylesheet" href="css/taskmanager.css">
 </head>
 <body>
-    <h1>Taskflow app</h1>
-    <header>
-        <nav>
+    <!--head informations-->
+
+    <header class="header" id="header">
+
+        <!-- Logo and Title -->
+
+        <!-- Hidden checkbox that drives the mobile menu -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+
+        <div class="logo">
+            <img src="assets/logo.png" alt="TaskFlow Logo" width="50" height="50">
+            <h2>Task<span class="logo-accent">Flow</span></h2>
+        </div>
+
+        <!-- Navigation Menu -->
+
+        <nav class="navbar">
             <ul>
                 <li><a href="#dashboard">Dashboard</a></li>
                 <li><a href="#my-tasks">My Tasks</a></li>
@@ -16,14 +31,25 @@
                 <li><a href="#about">About</a></li>
             </ul>
         </nav>
+
+        <!-- Profile picture and user information -->
+        <div class="profile" id="user-info">
+            <img src="assets/profile.png" alt="Profile Picture" width="30" height="30">
+            <span>Yeabsira</span>
+        </div>
+
+        <!-- Hamburger icon -->
+        <label class="menu-toggle" for="nav-toggle" aria-label="Toggle menu">&#9776;</label>
     </header>
+
+
     <!--user information-->
-    <section>
+    <section class="profile1" id="user-info">
 
         <img src="assets/profile.png" alt="Profile Picture" width="30" height="30">
         <p><strong>Name:</strong> Yeabsira Kebede</p>
         <p><strong>Email:</strong> yeabsira.kebede@example.com</p>
-        <p><strong>Username:</strong> yeab12</p>
+        <p><strong>Username:</strong> yeab</p>
         <p>Hey there! Welcome to Taskmanager. No more scattered notes or forgotten deadlines.</p>
         <p>Start small add just one thing you want to knock out today and take it step by step.</p>
     </section> <hr>

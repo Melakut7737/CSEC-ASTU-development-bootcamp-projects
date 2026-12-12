@@ -1,0 +1,156 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgba(210, 214, 224, 0.5);
+    overflow-x: hidden;
+}
+
+
+
+
+/*header styles*/
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 100%;
+    padding:0 15px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    z-index: 1000;
+    box-shadow: 0 20px 90px rgba(2, 75, 247, 0.5);
+
+}
+/*logo styles*/
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.logo-accent{
+    color: #4f46e5;
+}
+
+/*navbar styles*/
+
+.navbar{
+    display: flex;
+    align-items: center;
+    margin-right: 30px;
+    margin-left: auto;
+    min-width: 0;
+}
+.navbar ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 10px;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+}
+.navbar a {
+    text-decoration: none;
+    color: #181616;
+    padding: 8px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+    
+}
+.navbar a:hover {
+    background-color: #4f46e5;
+    color: white;
+}
+/*profile styles*/
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-right: 20px;
+}
+.profile img{
+    width: 40px;
+    height:40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profile span{
+    display: block;
+    margin:0;
+}
+
+/*media queries for tablets and mobile devices*/
+
+/*media query for tablets*/
+/*hamburger icon (hidden on desktop)*/
+.nav-toggle-input{
+    display: none ;
+}
+.menu-toggle{
+    display: none;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    color: #0c0b0b;
+    padding: 4px 8px;
+    user-select: none;
+}
+
+/*media query for tablets and mobile devices*/
+@media (max-width: 768px) {
+    .menu-toggle{
+        display: block;
+    }
+    .profile{
+        margin-left: auto;
+        margin-right: 5px;
+    }
+
+    /* nav becomes a dropdown panel under the header, shown when the checkbox is checked */
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin: 0;
+        background-color: #ffffff;
+        box-shadow: 0 10px 20px rgba(2, 75, 247, 0.2);
+    }
+    .nav-toggle-input:checked ~ .navbar {
+        display: block;
+    }
+    .navbar ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 15px;
+    }
+    .navbar a {
+        display: block;
+        padding: 10px;
+    }
+    .navbar a:hover {
+        background-color: #4f46e5;
+        color: white;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+}
+.profile1{
+    width: 100%;
+    height: 30%;
+}
