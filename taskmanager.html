@@ -32,11 +32,14 @@
             </ul>
         </nav>
 
-        <!-- Profile picture and user information -->
-        <div class="profile" id="user-info">
+        <!-- Hidden checkbox that opens the profile dropdown -->
+        <input type="checkbox" id="profile-toggle" class="profile-toggle-input">
+
+        <!-- Profile picture and user information (click to open dropdown) -->
+        <label class="profile" id="user-info" for="profile-toggle">
             <img src="assets/profile.png" alt="Profile Picture" width="30" height="30">
             <span>Yeabsira</span>
-        </div>
+        </label>
 
         <!-- Hamburger icon -->
         <label class="menu-toggle" for="nav-toggle" aria-label="Toggle menu">&#9776;</label>
@@ -44,7 +47,7 @@
 
 
     <!--user information-->
-    <section class="profile1" id="user-info">
+    <section class="profile-card" id="profile-card">
 
         <img src="assets/profile.png" alt="Profile Picture" width="30" height="30">
         <p><strong>Name:</strong> Yeabsira Kebede</p>
@@ -52,15 +55,13 @@
         <p><strong>Username:</strong> yeab</p>
         <p>Hey there! Welcome to Taskmanager. No more scattered notes or forgotten deadlines.</p>
         <p>Start small add just one thing you want to knock out today and take it step by step.</p>
-    </section> <hr>
+    </section>
     <!-- Dashboard Section -->
 
 <section id="dashboard">
     <h2>Dashboard</h2>
-    <fieldset>
-    <legend>Dashboard</legend>
     <p>Welcome to your TaskFlow dashboard!</p>
-
+    <div class="stats-grid">
     <article>
         <h3>Total Tasks</h3>
         <p>15</p>
@@ -80,11 +81,12 @@
         <h3>Overdue Tasks</h3>
         <p>3</p>
     </article>
+    </div>
 </fieldset>
 </section>
 
 
-<fieldset id="create-task">
+<fieldset id="create-task" class="create-task">
     <legend>Create a New Task</legend>
     <p>Fill in the information below to create a new task.</p>
 
