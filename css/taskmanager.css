@@ -497,9 +497,11 @@ body:has(#profile-toggle:checked) .profile-card {
 }
 .categ-grid {
   display: grid;
-   grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 20px;
+  width: 100%;
 }
+
 .categ-grid article {
   background-color: #ffffff;
   border-radius: 14px;
@@ -632,13 +634,40 @@ footer#about a:hover {
   text-decoration: underline;
 }
 
-/*media query for tablets and mobile devices*/
+/* ===== Tablet Breakpoint (max-width: 992px) ===== */
+@media (max-width: 992px) {
+  /* 2x2 grid for dashboard stats on tablets */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  /* Prevent category cards from forcing 500px width */
+  .categ-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+
+  /* Allow the 8-column table to scroll smoothly inside its card */
+  #my-tasks {
+    padding: 16px;
+  }
+
+  #my-tasks table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* ===== Mobile & Small Tablet Breakpoint (max-width: 768px) ===== */
 @media (max-width: 768px) {
   .menu-toggle {
     display: block;
   }
 
-  /* nav becomes a dropdown panel under the header, shown when the checkbox is checked */
+  /* Mobile dropdown navbar */
   .navbar {
     display: none;
     position: absolute;
@@ -649,19 +678,23 @@ footer#about a:hover {
     background-color: #ffffff;
     box-shadow: 0 10px 20px rgba(2, 75, 247, 0.2);
   }
+
   .nav-toggle-input:checked ~ .navbar {
     display: block;
   }
+
   .navbar ul {
     flex-direction: column;
     align-items: stretch;
     gap: 0;
     padding: 8px 15px;
   }
+
   .navbar a {
     display: block;
     padding: 10px;
   }
+
   .navbar a:hover {
     background-color: #4f46e5;
     color: white;
@@ -671,20 +704,78 @@ footer#about a:hover {
     width: 40px;
     height: 40px;
   }
+
   .logo h2 {
     font-size: 20px;
   }
+
   .header {
     padding: 0 10px;
   }
+
   .profile {
     margin-left: auto;
     margin-right: 5px;
   }
-  #dashboard {
+
+  /* Center all sections with even side spacing */
+  #dashboard,
+  #create-task,
+  #my-tasks,
+  #categories,
+  #task-search,
+  footer#about {
+    width: 94%;
+    margin: 20px auto;
+    padding: 16px;
+  }
+
+  /* Keep dashboard stats in a clean 2-column grid with gaps */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0;
+  }
+
+  .stats-grid article {
+    padding: 16px 12px;
+  }
+
+  .stats-grid p {
+    font-size: 28px;
+  }
+
+  /* Force category boxes into 1 full-width column on phones */
+  .categ-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
     width: 100%;
-    margin-left: auto;
-    margin-right: auto;
+  }
+
+  /* Keep table compact & horizontally scrollable inside #my-tasks */
+  #my-tasks table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    font-size: 0.85rem;
+  }
+
+  #my-tasks th,
+  #my-tasks td {
+    padding: 10px;
+    white-space: nowrap;
+  }
+
+  /* Stack footer columns cleanly on mobile */
+  footer#about {
+    grid-template-columns: 1fr;
     text-align: center;
+  }
+}
+
+/* ===== Extra Small Phones (max-width: 420px) ===== */
+@media (max-width: 420px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
   }
 }
