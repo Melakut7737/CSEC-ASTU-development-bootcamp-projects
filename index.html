@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>task manager app</title>
-    <link rel="stylesheet" href="css/taskmanager.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <!--head informations-->
@@ -58,7 +58,7 @@
     </section>
     <!-- Dashboard Section -->
 
-<section id="dashboard">
+<section id="dashboard" class="dashboard">
     <h2>Dashboard</h2>
     <p>Welcome to your TaskFlow dashboard!</p>
     <div class="stats-grid">
@@ -177,7 +177,7 @@
 </fieldset>
 
 
-<section id="my-tasks">
+<section id="my-tasks" class="my-tasks">
     <h2>My Tasks</h2>
     <p>Here are your existing tasks.</p>
 
@@ -291,7 +291,7 @@
 
 
 
-<section id="categories">
+<section id="categories" class="categories">
     <h2>Task Categories</h2>
     <p>Organize your tasks into different categories.</p>
     <div class="categ-grid">
@@ -332,14 +332,13 @@
     </div>
 </section>
 
-
-<section id="task-search">
+<!--task search and filter-->
+<section id="task-search" class="task-search">
     <h2>Search and Filter Tasks</h2>
     <p>Find your tasks by name, category, or status.</p>
 
     <form action="#" method="get">
 
-        <fieldset>
 
             <!-- Search by task name -->
             <div>
@@ -377,14 +376,12 @@
             </div>
 
             <!-- Submit button -->
-            <button type="submit">Search Tasks</button>
-
-        </fieldset>
+            <button type="submit" >Search Tasks</button>
 
     </form>
 </section>
 
-<footer id="about">
+<footer id="about" class="about">
     <section>
         <h2>TaskFlow</h2>
         <p>Your personal task management application.</p>

@@ -190,18 +190,18 @@ body:has(#profile-toggle:checked) .profile-card {
 
 /*dashboard-style*/
 
-#dashboard {
+.dashboard {
   scroll-margin-top: 200px;
   width: var(--section-width);
 }
-#dashboard h2 {
+.dashboard h2 {
   padding: 0 8px;
   font-size: var(--heading-size);
   font-weight: bold;
   color: var(--primary-color);
   text-align: center;
 }
-#dashboard > p {
+.dashboard > p {
   text-align: center;
   color: #6b7280;
   font-weight: bold;
@@ -242,7 +242,7 @@ body:has(#profile-toggle:checked) .profile-card {
 }
 
 /* ===== Create task form ===== */
-#create-task {
+.create-task {
   scroll-margin-top: 120px;
   width: 98%;
   max-width: 1000px;
@@ -254,42 +254,42 @@ body:has(#profile-toggle:checked) .profile-card {
   box-shadow: var(--box-shadow);
   box-sizing: border-box;
 }
-#create-task h2 {
+.create-task h2 {
   padding: 0 8px;
   font-size: var(--heading-size);
   font-weight: bold;
   color: var(--primary-color);
   text-align: center;
 }
-#create-task > p {
+.create-task > p {
   text-align: center;
   color: #6b7280;
   margin: 0 0 20px;
   font-weight: bold;
 }
-#create-task form {
+.create-task form {
   display: grid;
   grid-template-columns: 1fr;
   gap: 18px 20px;
 }
 /* Each field group: label above, control below, same width */
-#create-task form > div {
+.create-task form > div {
   display: flex;
   flex-direction: column;
   gap: 6px;
   min-width: 0;
 }
-#create-task label {
+.create-task label {
   font-size: 15px;
   font-weight: bold;
   color: #374151;
 }
-#create-task br {
+.create-task br {
   display: none;
 }
-#create-task input:not([type="checkbox"]),
-#create-task textarea,
-#create-task select {
+.create-task input:not([type="checkbox"]),
+.create-task textarea,
+.create-task select {
   width: 100%;
   min-height: 44px;
   padding: 10px 12px;
@@ -304,36 +304,36 @@ body:has(#profile-toggle:checked) .profile-card {
     border-color 0.2s,
     box-shadow 0.2s;
 }
-#create-task textarea {
+.create-task textarea {
   min-height: 60px;
   resize: vertical;
 }
-#create-task input:not([type="checkbox"]):focus,
-#create-task textarea:focus,
-#create-task select:focus {
+.create-task input:not([type="checkbox"]):focus,
+.create-task textarea:focus,
+.create-task select:focus {
   outline: none;
   border-color: var(--hover-color);
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25);
 }
 /* Reminder checkbox row */
-#create-task form > div:has(input[type="checkbox"]) {
+.create-task form > div:has(input[type="checkbox"]) {
   flex-direction: row;
   align-items: center;
   gap: 10px;
 }
-#create-task input[type="checkbox"] {
+.create-task input[type="checkbox"] {
   width: 18px;
   height: 18px;
   margin: 0;
   accent-color: var(--hover-color);
   cursor: pointer;
 }
-#create-task form > div:has(input[type="checkbox"]) label {
+.create-task form > div:has(input[type="checkbox"]) label {
   font-weight: normal;
   cursor: pointer;
 }
 /* Submit button */
-#create-task button[type="submit"] {
+.create-task button[type="submit"] {
   justify-self: stretch;
   min-height: 46px;
   padding: 10px 20px;
@@ -348,20 +348,20 @@ body:has(#profile-toggle:checked) .profile-card {
     background-color 0.2s,
     transform 0.1s;
 }
-#create-task button[type="submit"]:hover {
+.create-task button[type="submit"]:hover {
   background-color: var(--hover-color);
 }
-#create-task button[type="submit"]:active {
+.create-task button[type="submit"]:active {
   transform: scale(0.98);
 }
-#create-task button[type="submit"]:focus-visible {
+.create-task button[type="submit"]:focus-visible {
   outline: 3px solid rgba(79, 70, 229, 0.4);
   outline-offset: 2px;
 }
 
 /*existing tasks list by table*/
 
-#my-tasks {
+.my-tasks {
   width: var(--section-width);
   scroll-margin-top: 100px;
   display: flex;
@@ -374,7 +374,7 @@ body:has(#profile-toggle:checked) .profile-card {
   box-sizing: border-box;
 }
 /* 1. Clean up the table & remove bulky HTML borders */
-#my-tasks table {
+.my-tasks table {
   width: 100%;
   border-collapse: collapse;
   border: 1px solid #e2e8f0;
@@ -383,7 +383,7 @@ body:has(#profile-toggle:checked) .profile-card {
   font-size: 0.9rem;
   margin-bottom: 24px;
 }
-#my-tasks h2 {
+.my-tasks h2 {
   padding: 0 8px;
   font-size: var(--heading-size);
   font-weight: bold;
@@ -391,24 +391,24 @@ body:has(#profile-toggle:checked) .profile-card {
   text-align: center;
 }
 
-#my-tasks th,
-#my-tasks td {
+.my-tasks th,
+.my-tasks td {
   border: 1px solid #e2e8f0; /* Overrides border="3" */
   padding: 12px 14px;
   text-align: left;
   vertical-align: middle;
 }
 
-#my-tasks thead th {
+.my-tasks thead th {
   background-color: #f8fafc;
   color: #1e293b;
   font-weight: 600;
 }
 
 /* 2. Give the Priority column enough width so pills never squish */
-#my-tasks td.high,
-#my-tasks td.medium,
-#my-tasks td.low {
+.my-tasks td.high,
+.my-tasks td.medium,
+.my-tasks td.low {
   min-width: 95px;
   position: relative;
   z-index: 1;
@@ -418,9 +418,9 @@ body:has(#profile-toggle:checked) .profile-card {
 }
 
 /* 3. Neatly sized pill background */
-#my-tasks td.high::before,
-#my-tasks td.medium::before,
-#my-tasks td.low::before {
+.my-tasks td.high::before,
+.my-tasks td.medium::before,
+.my-tasks td.low::before {
   content: "";
   position: absolute;
   inset: 8px 12px;
@@ -478,7 +478,7 @@ body:has(#profile-toggle:checked) .profile-card {
 }
 
 /*task categories*/
-#categories {
+.categories {
   width: var(--section-width);
   scroll-margin-top: 100px;
   display: flex;
@@ -489,7 +489,7 @@ body:has(#profile-toggle:checked) .profile-card {
   margin: 23px auto;
   border-radius: var(--border-radius);
 }
-#categories h2 {
+.categories h2 {
   font-size: var(--heading-size);
   font-weight: bold;
   color: var(--primary-color);
@@ -516,7 +516,7 @@ body:has(#profile-toggle:checked) .profile-card {
   margin-bottom: 0;
 }
 /*task search and filtering styling*/
-#task-search {
+.task-search {
   scroll-margin-top: 120px;
   width: 98%;
   max-width: 1000px;
@@ -528,46 +528,54 @@ body:has(#profile-toggle:checked) .profile-card {
   box-shadow: var(--box-shadow);
   box-sizing: border-box;
 }
-#task-search h2 {
+.task-search h2 {
   padding: 0 8px;
   font-size: var(--heading-size);
   font-weight: bold;
   color: var(--primary-color);
   text-align: center;
 }
-#task-search p {
+.header p {
   text-align: center;
   color: #6b7280;
   margin: 0 0 20px;
   font-weight: bold;
 }
-#task-search form fieldset {
+.task-search form {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 18px 20px;
+  gap: 20px 20px;
 }
-#task-search form fieldset > div {
+.task-search form > div {
   display: flex;
   flex-direction: column;
-  gap: 20px 20px;
   min-width: 0;
+  gap: 5px;
 }
-#task-search label {
+.task-search label {
   font-size: 15px;
   font-weight: bold;
   color: #374151;
-  border-radius: 4px;
+  border-radius: 5px;
 }
-#task-search br {
-  display: none;
+.task-search button[type="submit"] {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-right: 4px;
+  color: white;
+  font-weight: bold;
+  background-color: blue;
+  height: 2.5rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    transform 0.1s;
 }
-#task-search fieldset {
-  display: none;
-  padding: 0;
-  margin: 0;
-}
-#task-search input[type="search"],
-#task-search select {
+.task-search input[type="search"],
+.task-search select {
   width: 100%;
   min-height: 44px;
   padding: 10px 12px;
@@ -582,8 +590,8 @@ body:has(#profile-toggle:checked) .profile-card {
     border-color 0.2s,
     box-shadow 0.2s;
 }
-#task-search input[type="search"]:focus,
-#task-search select:focus {
+.task-search input[type="search"]:focus,
+.task-search select:focus {
   outline: none;
   border-color: #2563eb;
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
@@ -599,7 +607,10 @@ footer#about {
   box-shadow: var(--box-shadow);
   box-sizing: border-box;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(var(--footer-min-column), 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(var(--footer-min-column), 1fr)
+  );
   gap: var(--footer-gap);
   color: var(--footer-text-color);
 }
@@ -719,11 +730,11 @@ footer#about a:hover {
   }
 
   /* Center all sections with even side spacing */
-  #dashboard,
-  #create-task,
-  #my-tasks,
-  #categories,
-  #task-search,
+  .dashboard,
+  .create-task,
+  .my-tasks,
+  .categories,
+  .task-search,
   footer#about {
     width: 94%;
     margin: 20px auto;
@@ -777,5 +788,67 @@ footer#about a:hover {
 @media (max-width: 420px) {
   .stats-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/*dark mode*/
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-color: #818cf8;
+    --hover-color: #6366f1;
+    --page-bg: #0f172a;
+    --card-bg: #1e293b;
+    --subcard-bg: #0f172a;
+    --text-main: #f1f5f9;
+    --border-color: #334155;
+    --box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.6);
+    --h2-color: #93c5fd;
+    --footer-bg: #1e293b;
+    --footer-text-color: #cbd5e1;
+  }
+
+  body {
+    background-color: var(--page-bg);
+    color: var(--text-main);
+  }
+
+  .header,
+  .profile-card,
+  .stats-grid article,
+  .create-task,
+  .my-tasks,
+  .my-tasks table,
+  .categories,
+  .task-search,
+  .navbar {
+    background-color: var(--card-bg);
+    color: var(--text-main);
+  }
+
+  .categ-grid article,
+  .my-tasks thead th,
+  .create-task input:not([type="checkbox"]),
+  .create-task textarea,
+  .create-task select,
+  .task-search input[type="search"],
+  .task-search select {
+    background-color: var(--subcard-bg);
+    color: var(--text-main);
+    border-color: var(--border-color);
+  }
+
+  .my-tasks th,
+  .my-tasks td,
+  .categ-grid article {
+    border-color: var(--border-color);
+  }
+
+  .navbar a,
+  .stats-grid h3,
+  .create-task label,
+  .task-search label,
+  .menu-toggle {
+    color: var(--text-main);
   }
 }
