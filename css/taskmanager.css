@@ -12,6 +12,13 @@
   --h2-color: rgb(12, 12, 226);
   --h2-font-size: 1.5rem;
   --h2-line-height: 1.4;
+  --footer-bg: #ffffff;
+  --footer-padding: 24px 20px;
+  --footer-gap: 20px;
+  --footer-min-column: 220px;
+  --footer-text-color: #374151;
+  --footer-heading-color: var(--primary-color);
+  --footer-link-color: var(--hover-color);
 }
 * {
   box-sizing: border-box;
@@ -362,7 +369,7 @@ body:has(#profile-toggle:checked) .profile-card {
   align-items: center;
   background-color: var(--background-color);
   box-shadow: var(--box-shadow);
-  margin: 23px;
+  margin: 23px auto;
   border-radius: var(--border-radius);
   box-sizing: border-box;
 }
@@ -460,12 +467,12 @@ body:has(#profile-toggle:checked) .profile-card {
   background: var(--hover-color);
 }
 
-#my-tasks td button[type="button"] {
+#my-tasks td button.edit-btn {
   background-color: #aeccf5;
   color: #1e40af;
 }
 
-#my-tasks td button[type="button1"] {
+#my-tasks td button.delete-btn {
   background-color: #fd0303;
   color: #4d2323;
 }
@@ -479,7 +486,7 @@ body:has(#profile-toggle:checked) .profile-card {
   align-items: center;
   background-color: var(--background-color);
   box-shadow: var(--box-shadow);
-  margin: 23px;
+  margin: 23px auto;
   border-radius: var(--border-radius);
 }
 #categories h2 {
@@ -490,9 +497,8 @@ body:has(#profile-toggle:checked) .profile-card {
 }
 .categ-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  padding: 10px;
-  gap: 10px;
+   grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 20px;
 }
 .categ-grid article {
   background-color: #ffffff;
@@ -506,6 +512,124 @@ body:has(#profile-toggle:checked) .profile-card {
   color: rgb(8, 157, 198);
   text-align: center;
   margin-bottom: 0;
+}
+/*task search and filtering styling*/
+#task-search {
+  scroll-margin-top: 120px;
+  width: 98%;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px 24px 28px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 15px;
+  box-shadow: var(--box-shadow);
+  box-sizing: border-box;
+}
+#task-search h2 {
+  padding: 0 8px;
+  font-size: var(--heading-size);
+  font-weight: bold;
+  color: var(--primary-color);
+  text-align: center;
+}
+#task-search p {
+  text-align: center;
+  color: #6b7280;
+  margin: 0 0 20px;
+  font-weight: bold;
+}
+#task-search form fieldset {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px 20px;
+}
+#task-search form fieldset > div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px 20px;
+  min-width: 0;
+}
+#task-search label {
+  font-size: 15px;
+  font-weight: bold;
+  color: #374151;
+  border-radius: 4px;
+}
+#task-search br {
+  display: none;
+}
+#task-search fieldset {
+  display: none;
+  padding: 0;
+  margin: 0;
+}
+#task-search input[type="search"],
+#task-search select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 16px;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+#task-search input[type="search"]:focus,
+#task-search select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ===== Footer ===== */
+footer#about {
+  width: var(--section-width);
+  margin: 30px auto;
+  padding: var(--footer-padding);
+  background-color: var(--footer-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--footer-min-column), 1fr));
+  gap: var(--footer-gap);
+  color: var(--footer-text-color);
+}
+footer#about section {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+footer#about h2,
+footer#about h3 {
+  margin: 0 0 8px;
+  color: var(--footer-heading-color);
+  font-weight: bold;
+}
+footer#about h2 {
+  font-size: var(--h2-font-size);
+  line-height: var(--h2-line-height);
+}
+footer#about h3 {
+  font-size: 1.1rem;
+}
+footer#about p {
+  margin: 0 0 6px;
+  font-size: var(--paragraph-size);
+  line-height: var(--h2-line-height);
+}
+footer#about a {
+  color: var(--footer-link-color);
+  text-decoration: none;
+  word-break: break-word;
+}
+footer#about a:hover {
+  text-decoration: underline;
 }
 
 /*media query for tablets and mobile devices*/
